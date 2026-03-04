@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {"epf_no": "156", "name": "Lilantha Wijayasiriwardana", "division": "DIV0348-Information Technology - UAPL", "nic": "682550856V"},
+    {"epf_no": "350", "name": "Sampath Perera", "division": "DIV0301-Finance - UAPL", "nic": "755123456V"},
+    {"epf_no": "412", "name": "Kumara Dissanayake", "division": "DIV0305-Claims - UAPL", "nic": "801234567V"},
+    {"epf_no": "520", "name": "Nimal Fernando", "division": "DIV0310-Operations - UAPL", "nic": "781234567V"},
+    {"epf_no": "611", "name": "Kamal Jayawardena", "division": "DIV0315-Sales - UAPL", "nic": "851234567V"},
+    {"epf_no": "715", "name": "Sunil Rathnayake", "division": "DIV0320-Marketing - UAPL", "nic": "791234567V"},
+    {"epf_no": "830", "name": "Ajith Bandara", "division": "DIV0325-HR - UAPL", "nic": "881234567V"},
+    {"epf_no": "852", "name": "Ruwan Silva (EXCO)", "division": "DIV0330-Executive - UAPL", "nic": "701234567V"},
+    {"epf_no": "945", "name": "Dinesh Pathirana", "division": "DIV0335-Underwriting - UAPL", "nic": "901234567V"},
+    {"epf_no": "1050", "name": "Prasad Gunasekara", "division": "DIV0340-Actuarial - UAPL", "nic": "821234567V"},
+    {"epf_no": "1120", "name": "Mahesh Wijesinghe", "division": "DIV0345-Legal - UAPL", "nic": "751234567V"},
+    {"epf_no": "1200", "name": "Tharanga Herath", "division": "DIV0348-Information Technology - UAPL", "nic": "831234567V"},
+    {"epf_no": "1300", "name": "Chaminda Rajakaruna", "division": "DIV0350-Compliance - UAPL", "nic": "771234567V"},
+    {"epf_no": "1461", "name": "Gamini Fonseka (EXCO)", "division": "DIV0301-Finance - UAPL", "nic": "691234567V"},
+    {"epf_no": "1500", "name": "Ranjith Madushan", "division": "DIV0305-Claims - UAPL", "nic": "861234567V"},
+    {"epf_no": "1620", "name": "Pradeep Kumara", "division": "DIV0310-Operations - UAPL", "nic": "811234567V"},
+    {"epf_no": "1750", "name": "Sanjeewa De Silva", "division": "DIV0315-Sales - UAPL", "nic": "891234567V"},
+    {"epf_no": "1880", "name": "Lasantha Wickramasinghe", "division": "DIV0320-Marketing - UAPL", "nic": "761234567V"},
+    {"epf_no": "2010", "name": "Nuwan Premaratne", "division": "DIV0325-HR - UAPL", "nic": "841234567V"},
+    {"epf_no": "2150", "name": "Asela Gunaratne", "division": "DIV0330-Executive - UAPL", "nic": "871234567V"}
+  ],
+  "removed_epfs": [
+    "852", "1461", "3034", "3189", "4768", "4820", "5106", "5543",
+    "5696", "5905", "6039", "6142", "6203", "6207", "6241", "6274",
+    "6344", "6352", "6353", "6498", "6537", "6549", "6554", "6558",
+    "6611", "6650", "6671", "6737", "6743", "6780", "6810", "6838",
+    "6867", "6873", "6909", "6967", "6978", "7040", "7052", "7097",
+    "0T1048", "0T1073", "0T1075", "0T1095", "0T1128", "0T1155", "0T1157"
+  ]
+}
